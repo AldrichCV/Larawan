@@ -1,0 +1,9 @@
+{
+	"devDependencies": {
+		"@prettier/plugin-php": "^0.24.0",
+		"prettier": "^3.7.4"
+	},
+	"scripts": {
+		"format": "prettier --write \"application/**/*.{php,html}\" \"assets/**/*.{js,css,html}\""
+	}
+}

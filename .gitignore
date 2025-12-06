@@ -1,0 +1,32 @@
+# Environment
+.env
+
+# Node dependencies
+node_modules/
+template/node_modules/
+
+# Composer
+/vendor/
+
+# Cache & runtime
+/cache/
+/storage/
+bootstrap/cache/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Gulp / Build
+dist/
+.tmp/
+
+# SQL dumps (optional - remove if you really want to upload this)
+*.sql
